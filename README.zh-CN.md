@@ -1,5 +1,7 @@
 # ProcCmdLine · 进程命令行查看器
 
+[![build](https://github.com/kaka522/PCLV/actions/workflows/build.yml/badge.svg)](https://github.com/kaka522/PCLV/actions/workflows/build.yml)
+
 一个小巧的原生 Windows 小工具：**列出所有正在运行的进程的完整命令行**，输入关键字即时模糊过滤，支持参数拆分、关键字高亮、中英文界面切换和托盘驻留。
 
 纯 **Win32 API + GDI+**，没有 Qt / MFC / ImGui，没有任何运行时依赖，一个 `main.cpp` + CMake 就能编出来。
@@ -97,3 +99,4 @@ GitHub Actions 每次 push / PR 都会用 MSVC 编 x64 和 Win32 两个版本，
 MIT，见 [LICENSE](LICENSE)。
 
 随遇而安 出品 · QQ **168751**
+

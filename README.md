@@ -1,5 +1,7 @@
 # ProcCmdLine — Process Command Line Viewer
 
+[![build](https://github.com/kaka522/PCLV/actions/workflows/build.yml/badge.svg)](https://github.com/kaka522/PCLV/actions/workflows/build.yml)
+
 A tiny native Windows tool that lists the **full command line of every running process**, with instant fuzzy filtering, keyboard-highlighting, bilingual UI (中文 / English) and a tray icon.
 
 Pure **Win32 + GDI+**. No Qt, no MFC, no ImGui, no runtime dependencies — a single `main.cpp` and CMake.
@@ -97,3 +99,4 @@ GitHub Actions builds the project with MSVC for both x64 and Win32 on every push
 MIT — see [LICENSE](LICENSE).
 
 Made by **随遇而安** · QQ **168751**
+
