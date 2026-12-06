@@ -76,10 +76,15 @@ main.cpp                 全部实现（UI、WMI、渲染、i18n、托盘）
 app.rc / app.manifest    图标、版本信息、DPI 与 UTF-8 清单
 app.ico                  多尺寸图标 16/24/32/48/64/128/256
 CMakeLists.txt           构建脚本
+.github/workflows/        CI：MSVC x64 / Win32 自动构建
 docs/ARCHITECTURE.md     架构说明
 CHANGELOG.md             开发日志
 README.zh-CN.md          中文说明
 ```
+
+## CI
+
+GitHub Actions builds the project with MSVC for both x64 and Win32 on every push and pull request; the compiled exe is attached as a build artifact.
 
 ## Documentation
 

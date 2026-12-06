@@ -76,10 +76,15 @@ main.cpp                 全部实现（UI、WMI、渲染、i18n、托盘）
 app.rc / app.manifest    图标、版本信息、DPI 与 UTF-8 清单
 app.ico                  多尺寸图标 16/24/32/48/64/128/256
 CMakeLists.txt           构建脚本
+.github/workflows/        CI：MSVC x64 / Win32 自动构建
 docs/ARCHITECTURE.md     架构说明
 CHANGELOG.md             开发日志
 README.md                English README
 ```
+
+## 持续集成
+
+GitHub Actions 每次 push / PR 都会用 MSVC 编 x64 和 Win32 两个版本，编好的 exe 作为 artifact 附在构建结果里。
 
 ## 文档
 
