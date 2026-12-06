@@ -106,7 +106,7 @@ struct Strings {
 static const Strings kStrZh = {
     L"进程命令行查看器",
     L"Win32 · CMake · WMI 枚举 · 输入关键字即时过滤",
-    L"输入关键字，例如 supertank",
+    L"输入关键字，例如 svchost",
 
     L"查询", L"枚举中…", L"复制", L"以管理员运行", L"已提权",
 
@@ -133,7 +133,7 @@ static const Strings kStrZh = {
 static const Strings kStrEn = {
     L"Process Command Line Viewer",
     L"Win32 · CMake · WMI enumeration · type to filter instantly",
-    L"Type a keyword, e.g. supertank",
+    L"Type a keyword, e.g. svchost",
 
     L"Refresh", L"Scanning…", L"Copy", L"Run as admin", L"Elevated",
 

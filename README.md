@@ -14,9 +14,9 @@ Pure **Win32 + GDI+**. No Qt, no MFC, no ImGui, no runtime dependencies — a si
 
 ## Why
 
-Task Manager shows you *that* a process is running, and `wmic process` shows you everything but in a wall of text. When you need to answer "which instance of SuperTank is that, and with which arguments did it start?", neither is pleasant.
+Task Manager shows you *that* a process is running, and `wmic process` shows you everything but in a wall of text. When you need to answer "which svchost instance is that, and which service set did it load?", neither is pleasant.
 
-ProcCmdLine keeps one WMI snapshot in memory and filters it **on every keystroke**, so typing `supertank` instantly leaves you with only the process you care about — command line, PID and all.
+ProcCmdLine keeps one WMI snapshot in memory and filters it **on every keystroke**, so typing `svchost` instantly leaves you with only the process you care about — command line, PID and all.
 
 ## Features
 
@@ -56,7 +56,7 @@ cmake --build build
 ## Usage
 
 1. Launch the exe. It enumerates processes in the background and shows the list.
-2. Type a keyword — e.g. `supertank`, a port number, a path fragment, a `-d=https://` prefix.
+2. Type a keyword — e.g. `svchost`, a port number, a path fragment, a `-d=https://` prefix.
 3. Flip **Split arguments** to see the argv breakdown; flip **Process name only** to filter on the image name alone.
 4. **Copy** or `Ctrl+C` puts the visible result on the clipboard.
 5. If high-privilege processes show `(unreadable, admin rights required)`, hit **Run as admin**.
@@ -99,4 +99,5 @@ GitHub Actions builds the project with MSVC for both x64 and Win32 on every push
 MIT — see [LICENSE](LICENSE).
 
 Made by **随遇而安** · QQ **168751**
+
 

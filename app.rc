@@ -9,8 +9,8 @@
 
 // 版本信息：文件属性 → 详细信息里可见
 1 VERSIONINFO
-FILEVERSION     1,0,0,0
-PRODUCTVERSION  1,0,0,0
+FILEVERSION     1,0,1,0
+PRODUCTVERSION  1,0,1,0
 FILEFLAGSMASK   0x3fL
 FILEFLAGS       0x0L
 FILEOS          VOS_NT_WINDOWS32
@@ -23,12 +23,12 @@ BEGIN
         BEGIN
             VALUE "CompanyName",      "随遇而安"
             VALUE "FileDescription",  "进程命令行查看器 - 支持模糊过滤"
-            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "FileVersion",      "1.0.1.0"
             VALUE "InternalName",     "ProcCmdLine"
             VALUE "LegalCopyright",   "Copyright (C) 2026 随遇而安 出品  QQ 168751"
             VALUE "OriginalFilename", "ProcCmdLine.exe"
             VALUE "ProductName",      "ProcCmdLine 进程命令行查看器"
-            VALUE "ProductVersion",   "1.0.0.0"
+            VALUE "ProductVersion",   "1.0.1.0"
             VALUE "Comments",         "随遇而安出品 QQ 168751"
         END
     END
