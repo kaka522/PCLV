@@ -1,0 +1,39 @@
+#pragma code_page(65001)
+#include <windows.h>
+
+// 嵌入清单：comctl32 v6 + Per-Monitor V2 DPI + UTF-8 代码页
+1 RT_MANIFEST "app.manifest"
+
+// 程序图标（多尺寸：16/24/32/48/64/128/256）
+101 ICON "app.ico"
+
+// 版本信息：文件属性 → 详细信息里可见
+1 VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+FILEFLAGSMASK   0x3fL
+FILEFLAGS       0x0L
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"                     // 简体中文 / Unicode
+        BEGIN
+            VALUE "CompanyName",      "随遇而安"
+            VALUE "FileDescription",  "进程命令行查看器 - 支持模糊过滤"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "ProcCmdLine"
+            VALUE "LegalCopyright",   "Copyright (C) 2026 随遇而安 出品  QQ 168751"
+            VALUE "OriginalFilename", "ProcCmdLine.exe"
+            VALUE "ProductName",      "ProcCmdLine 进程命令行查看器"
+            VALUE "ProductVersion",   "1.0.0.0"
+            VALUE "Comments",         "随遇而安出品 QQ 168751"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
